@@ -1,5 +1,6 @@
 # Dependencias
 node_modules/
+dist/
 
 # Variables de entorno
 .env
@@ -7,3 +8,5 @@ node_modules/
 # Si no quieres versionar estos archivos
 pnpm-lock.yaml
 
+
+/src/generated/prisma
